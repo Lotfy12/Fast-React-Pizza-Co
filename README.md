@@ -1,7 +1,7 @@
-# 🚀 Fast-React-Pizza-Co
+# 🚀 Fast React Pizza Co Website
 
 ## 🔍 Overview
-A Simple website using React to show the charge between friends
+A Simple website using React to show the charges between friends
 ---
 
 ### To Install and Run the Project
@@ -21,7 +21,7 @@ A Simple website using React to show the charge between friends
     ```
 4. Run the development server:
     ```bash
-    npm run 
+    npm start 
    
     ```
 📦 Versions in the Application
